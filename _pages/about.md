@@ -38,6 +38,7 @@ My research interests lie in the **theory and empirical science of deep learning
 
 
 ## Academic Activities
+* Safe-by-Design Superintelligence Workshop
 * Princeton ML Theory Summer School, August 2026
 * Workshop on Theoretical Perspectives on LLMs, UCSD, San Diego, March 2025
 * Heidelberg Laureate Forum, Heidelberg, Germany, September 2024 
