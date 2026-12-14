@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am a second-year PhD student at the University of Pennsylvania, advised by [Surbhi Goel](https://www.surbhigoel.com/) (Computer Science) and [Enric Boix-Adsera](https://eboix.github.io/) (Wharton Statistics & Data Science). I received my Bachelor's degree in Computer Science & Mathematics from HKUST in 2025. My research is supported by the AWS Asset Fellowship at Penn.
+Hi! I am a second-year PhD student at the University of Pennsylvania, advised by [Surbhi Goel](https://www.surbhigoel.com/) (Computer Science) and [Enric Boix-Adsera](https://eboix.github.io/) (Wharton Statistics & Data Science). I received my Bachelor's degree in Computer Science & Mathematics from HKUST in 2025.
 
 
 My research interests lie in the **theory and empirical science of deep learning and LLMs**: running experiments that probe how these models work, then building theory to explain what those experiments reveal. Recently, I have been focusing on the following questions:
@@ -19,7 +19,7 @@ My research interests lie in the **theory and empirical science of deep learning
 
 ## Education
 * PhD in Computer & Information Science, University of Pennsylvania, 2025–present
-* MS in Computer & Information Science, University of Pennsylvania, Expected Dec 2026 (En-route master to my PhD)
+* MS in Computer & Information Science, University of Pennsylvania, Expected Dec 2026 (En-route master)
 * BSc in Computer Science & Mathematics, The Hong Kong University of Science and Technology, 2025
 * Exchange semester, EPFL, Spring 2024
 
@@ -29,7 +29,7 @@ My research interests lie in the **theory and empirical science of deep learning
 ## Review Experience
 * Conference: NeurIPS (2024, 2025, 2026), ICML 2025, ICLR 2027, L4DC 2025
 * Journal: TPAMI, TMLR
-* Workshops: ICML 2026 Mech Interp Workshop, ICML 2026 CoLoRAI Workshop, ICLR 2026 Workshop on Scientific Methods for Understanding Deep Learning (Sci4DL), ICLR 2024 Workshop on Bridging the Gap Between Practice and Theory in Deep Learning (BGPT), ICML 2024 Workshop on Theoretical Foundations of Foundation Models (TF2M)
+* Workshops: ICML 2026 Mech Interp, ICML 2026 CoLoRAI, ICLR 2026 Sci4DL, ICLR 2024 BGPT, ICML 2024 TF2M
 
 ## Selected Awards 
 * AWS Asset Fellowship, 2026
