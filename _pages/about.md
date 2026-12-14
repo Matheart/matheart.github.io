@@ -23,6 +23,9 @@ My research interests lie in the **theory and empirical science of deep learning
 * BSc in Computer Science & Mathematics, The Hong Kong University of Science and Technology, 2025
 * Exchange semester, EPFL, Spring 2024
 
+## Teaching
+* CIS 5230: Ethical Algorithm Design, University of Pennsylvania, Spring 2027
+
 ## Review Experience
 * Conference: NeurIPS (2024, 2025, 2026), ICML 2025, ICLR 2027, L4DC 2025
 * Journal: TPAMI, TMLR
