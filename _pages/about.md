@@ -37,6 +37,9 @@ My research interests lie in the **theory and empirical science of deep learning
 * Hong Kong Government Scholarship, 2022–2025 
 
 
+## Invited Talk
+* [UIUC Machine Learning Seminar](https://publish.illinois.edu/ml-seminar/), Remote, 02/05/2027
+
 ## Academic Activities
 * [Safe-by-Design Superintelligence Workshop](https://resi.org/workshops/safe-by-design-superintelligence/), RESI, Cambridge, MA, December 2026
 * [Princeton ML Theory Summer School](https://mlschool.princeton.edu/), Princeton, NJ, August 2026
